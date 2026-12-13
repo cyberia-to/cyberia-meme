@@ -10,11 +10,11 @@ no build. `index.html` + `app.js` + `meme.css` on the house engine shared with c
 
 ## deploy
 
-    nu scripts/deploy.nu          # rsync → cyberproxy:/var/www/html/cyberia.meme/
+    nu scripts/deploy.nu          # rsync → front-primary:/var/www/html/cyberia.meme/
 
-- nginx: `/etc/nginx/sites-enabled/cyberia.meme` (mirrored in `apparatus/servers/cyberproxy/nginx/cyberia.meme`)
+- nginx: `/etc/nginx/sites-enabled/cyberia.meme` (mirrored in `apparatus/servers/front/nginx/cyberia.meme`)
 - TLS: certbot, `cyberia.meme` + `www.cyberia.meme`
-- DNS (Namecheap, via `nc-dns` on cyberproxy): `A @ 167.235.28.94`, `CNAME www cyberia.meme.`
+- DNS: our own nameservers, the zone is `apparatus/dns/zones/cyberia.meme.zone`
 - analytics: lytics tag in `<head>`
 
 ## adding a meme to the wall
